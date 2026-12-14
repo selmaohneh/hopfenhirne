@@ -103,6 +103,14 @@
     "played_events": 5,
     "winrate": 0.6
   },
+  "Jan": {
+    "attendances": 6,
+    "quizmaster_count": 0,
+    "hopfenhirn_des_monats_count": 1,
+    "wins": 1,
+    "played_events": 6,
+    "winrate": 0.1667
+  },
   "Lenny": {
     "attendances": 5,
     "quizmaster_count": 0,
@@ -115,14 +123,6 @@
     "attendances": 5,
     "quizmaster_count": 0,
     "hopfenhirn_des_monats_count": 0,
-    "wins": 1,
-    "played_events": 5,
-    "winrate": 0.2
-  },
-  "Jan": {
-    "attendances": 5,
-    "quizmaster_count": 0,
-    "hopfenhirn_des_monats_count": 1,
     "wins": 1,
     "played_events": 5,
     "winrate": 0.2
