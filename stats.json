@@ -48,12 +48,12 @@
     "winrate": 0.5
   },
   "Arthur": {
-    "attendances": 15,
+    "attendances": 16,
     "quizmaster_count": 1,
     "hopfenhirn_des_monats_count": 5,
     "wins": 4,
-    "played_events": 14,
-    "winrate": 0.2857
+    "played_events": 15,
+    "winrate": 0.2667
   },
   "Dennis G.": {
     "attendances": 14,
