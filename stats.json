@@ -1,35 +1,35 @@
 {
   "Whizzy": {
-    "attendances": 38,
+    "attendances": 39,
     "quizmaster_count": 6,
     "hopfenhirn_des_monats_count": 1,
     "wins": 6,
-    "played_events": 30,
-    "winrate": 0.2
+    "played_events": 31,
+    "winrate": 0.1935
   },
   "Cello": {
-    "attendances": 36,
+    "attendances": 37,
     "quizmaster_count": 7,
     "hopfenhirn_des_monats_count": 2,
     "wins": 7,
-    "played_events": 27,
-    "winrate": 0.2593
+    "played_events": 28,
+    "winrate": 0.25
   },
   "Luca": {
-    "attendances": 35,
+    "attendances": 36,
     "quizmaster_count": 5,
     "hopfenhirn_des_monats_count": 1,
-    "wins": 14,
-    "played_events": 29,
-    "winrate": 0.4828
+    "wins": 15,
+    "played_events": 30,
+    "winrate": 0.5
   },
   "Eric": {
-    "attendances": 23,
+    "attendances": 24,
     "quizmaster_count": 3,
     "hopfenhirn_des_monats_count": 0,
     "wins": 7,
-    "played_events": 20,
-    "winrate": 0.35
+    "played_events": 21,
+    "winrate": 0.3333
   },
   "Dennis M.": {
     "attendances": 18,
@@ -40,20 +40,20 @@
     "winrate": 0.4667
   },
   "Fabsi": {
-    "attendances": 16,
+    "attendances": 17,
     "quizmaster_count": 2,
     "hopfenhirn_des_monats_count": 0,
     "wins": 7,
-    "played_events": 14,
-    "winrate": 0.5
+    "played_events": 15,
+    "winrate": 0.4667
   },
   "Arthur": {
-    "attendances": 16,
+    "attendances": 17,
     "quizmaster_count": 1,
     "hopfenhirn_des_monats_count": 5,
     "wins": 4,
-    "played_events": 15,
-    "winrate": 0.2667
+    "played_events": 16,
+    "winrate": 0.25
   },
   "Dennis G.": {
     "attendances": 14,
@@ -72,12 +72,20 @@
     "winrate": 0.3
   },
   "Toni": {
-    "attendances": 10,
+    "attendances": 11,
     "quizmaster_count": 3,
     "hopfenhirn_des_monats_count": 0,
     "wins": 2,
+    "played_events": 8,
+    "winrate": 0.25
+  },
+  "Marvin": {
+    "attendances": 8,
+    "quizmaster_count": 1,
+    "hopfenhirn_des_monats_count": 3,
+    "wins": 4,
     "played_events": 7,
-    "winrate": 0.2857
+    "winrate": 0.5714
   },
   "Max": {
     "attendances": 8,
@@ -87,29 +95,21 @@
     "played_events": 7,
     "winrate": 0.2857
   },
-  "Marvin": {
+  "Philipp": {
     "attendances": 7,
     "quizmaster_count": 1,
-    "hopfenhirn_des_monats_count": 2,
+    "hopfenhirn_des_monats_count": 0,
     "wins": 3,
     "played_events": 6,
     "winrate": 0.5
   },
-  "Philipp": {
-    "attendances": 6,
-    "quizmaster_count": 1,
-    "hopfenhirn_des_monats_count": 0,
-    "wins": 3,
-    "played_events": 5,
-    "winrate": 0.6
-  },
   "Jan": {
-    "attendances": 6,
+    "attendances": 7,
     "quizmaster_count": 0,
     "hopfenhirn_des_monats_count": 1,
     "wins": 1,
-    "played_events": 6,
-    "winrate": 0.1667
+    "played_events": 7,
+    "winrate": 0.1429
   },
   "Lenny": {
     "attendances": 5,
@@ -127,6 +127,14 @@
     "played_events": 5,
     "winrate": 0.2
   },
+  "Joost": {
+    "attendances": 4,
+    "quizmaster_count": 3,
+    "hopfenhirn_des_monats_count": 0,
+    "wins": 0,
+    "played_events": 1,
+    "winrate": 0.0
+  },
   "Marius": {
     "attendances": 4,
     "quizmaster_count": 0,
@@ -143,12 +151,12 @@
     "played_events": 2,
     "winrate": 1.0
   },
-  "Joost": {
+  "Ceddy": {
     "attendances": 3,
-    "quizmaster_count": 2,
+    "quizmaster_count": 0,
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
-    "played_events": 1,
+    "played_events": 3,
     "winrate": 0.0
   },
   "Torben": {
@@ -176,14 +184,6 @@
     "winrate": 0.5
   },
   "Roya": {
-    "attendances": 2,
-    "quizmaster_count": 0,
-    "hopfenhirn_des_monats_count": 0,
-    "wins": 0,
-    "played_events": 2,
-    "winrate": 0.0
-  },
-  "Ceddy": {
     "attendances": 2,
     "quizmaster_count": 0,
     "hopfenhirn_des_monats_count": 0,
