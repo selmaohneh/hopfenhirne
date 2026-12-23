@@ -61,7 +61,7 @@ python remove_past_events.py YYYY-MM-DD
 
 ## Statistics Logic
 
-- `winrate` = wins / played_events (events where person attended but was not quizmaster); `null` if there are none, displayed as "n/a"
+- `winrate` = wins / played_events (events where person attended but was not quizmaster); `null` if there are none. The website leaves it blank below 3 `played_events`
 - `last_attendance` = date of the last event the person attended
 - Website displays only members with `attendances >= 3` whose `last_attendance` is less than 365 days ago in the stats table
 - Stats table is sortable by clicking column headers
