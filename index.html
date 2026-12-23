@@ -708,7 +708,7 @@
             <div class="section-head">
                 <p class="section-eyebrow">Zahlen, bitte!</p>
                 <h2>Statistiken</h2>
-                <p class="section-sub">Die ewige Tabelle aller Mitglieder mit mindestens drei Quiz-Teilnahmen.</p>
+                <p class="section-sub">Die ewige Tabelle aller Mitglieder mit mindestens drei Teilnahmen, die in den letzten 365 Tagen dabei waren.</p>
             </div>
             <div class="table-card">
                 <div class="table-scroll">
@@ -727,7 +727,7 @@
                     </table>
                 </div>
             </div>
-            <p class="table-hint">Tipp: Spaltenüberschriften anklicken zum Sortieren. Winrate = Siege ÷ Quiz-Teilnahmen (ohne Abende als Quizmaster).</p>
+            <p class="table-hint">Tipp: Spaltenüberschriften anklicken zum Sortieren. Winrate = Siege ÷ Quiz-Teilnahmen (ohne Abende als Quizmaster), n/a = noch nie mitgequizzt.</p>
         </section>
     </main>
 
@@ -925,19 +925,22 @@
                     cell.textContent = person.played_events;
                     row.appendChild(cell);
 
+                    const hasWinrate = person.played_events > 0;
                     cell = document.createElement('td');
                     const winrateWrap = document.createElement('div');
                     winrateWrap.className = 'winrate-cell';
                     const winrateValue = document.createElement('span');
                     winrateValue.className = 'winrate-value';
-                    winrateValue.textContent = `${(person.winrate * 100).toFixed(1)} %`;
+                    winrateValue.textContent = hasWinrate ? `${(person.winrate * 100).toFixed(1)} %` : 'n/a';
                     winrateWrap.appendChild(winrateValue);
-                    const winrateBar = document.createElement('div');
-                    winrateBar.className = 'winrate-bar';
-                    const winrateFill = document.createElement('span');
-                    winrateFill.style.width = `${Math.min(person.winrate * 100, 100)}%`;
-                    winrateBar.appendChild(winrateFill);
-                    winrateWrap.appendChild(winrateBar);
+                    if (hasWinrate) {
+                        const winrateBar = document.createElement('div');
+                        winrateBar.className = 'winrate-bar';
+                        const winrateFill = document.createElement('span');
+                        winrateFill.style.width = `${Math.min(person.winrate * 100, 100)}%`;
+                        winrateBar.appendChild(winrateFill);
+                        winrateWrap.appendChild(winrateBar);
+                    }
                     cell.appendChild(winrateWrap);
                     row.appendChild(cell);
 
@@ -998,6 +1001,11 @@
                         return currentSort.ascending ? valA.localeCompare(valB) : valB.localeCompare(valA);
                     }
 
+                    // People without a winrate (n/a) always go last
+                    if (column === 'winrate' && (valA === null || valB === null)) {
+                        return (valA === null) - (valB === null);
+                    }
+
                     // Numeric comparison
                     return currentSort.ascending ? valA - valB : valB - valA;
                 });
@@ -1010,13 +1018,17 @@
                 if (statsResponse.ok) {
                     const statsData = await statsResponse.json();
 
-                    // Convert to array and filter for played_events >= 3
+                    const now = new Date();
+                    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+                    const daysSince = isoDate => (today - Date.parse(isoDate)) / 86400000;
+
+                    // Only show people with at least 3 attendances who attended within the last 365 days
                     statsArray = Object.entries(statsData)
                         .map(([name, stats]) => ({ name, ...stats }))
-                        .filter(person => person.played_events >= 3);
+                        .filter(person => person.attendances >= 3 && daysSince(person.last_attendance) < 365);
 
-                    // Sort by winrate descending (default)
-                    statsArray.sort((a, b) => b.winrate - a.winrate);
+                    // Sort by winrate descending (default), n/a last
+                    statsArray.sort((a, b) => (b.winrate ?? -1) - (a.winrate ?? -1));
                     renderStatsTable(statsArray);
 
                     // Add click handlers to headers

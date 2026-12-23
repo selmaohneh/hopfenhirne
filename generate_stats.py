@@ -18,7 +18,8 @@ def main():
         "hopfenhirn_des_monats_count": 0,
         "wins": 0,
         "played_events": 0,
-        "winrate": 0.0
+        "winrate": None,
+        "last_attendance": None
     })
 
     # Process all JSON files in the data directory
@@ -35,11 +36,14 @@ def main():
             attendees = event_data.get("attendees", [])
             quizmasters = event_data.get("quizmasters", [])
             winners = event_data.get("winners", [])
+            event_date = event_data.get("date", json_file.stem)
             has_quiz = len(quizmasters) > 0
 
             # Count attendances
             for attendee in attendees:
                 stats[attendee]["attendances"] += 1
+                # Files are processed in chronological order
+                stats[attendee]["last_attendance"] = event_date
 
                 # Count events where person played (was not quizmaster and there was a quiz)
                 if has_quiz and attendee not in quizmasters:
@@ -70,7 +74,7 @@ def main():
         if played_events > 0:
             person_stats["winrate"] = round(person_stats["wins"] / played_events, 4)
         else:
-            person_stats["winrate"] = 0.0
+            person_stats["winrate"] = None
 
     # Convert defaultdict to regular dict and sort by attendances (descending)
     stats_dict = dict(stats)
