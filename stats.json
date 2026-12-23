@@ -5,7 +5,8 @@
     "hopfenhirn_des_monats_count": 1,
     "wins": 6,
     "played_events": 31,
-    "winrate": 0.1935
+    "winrate": 0.1935,
+    "last_attendance": "2026-12-22"
   },
   "Cello": {
     "attendances": 37,
@@ -13,7 +14,8 @@
     "hopfenhirn_des_monats_count": 2,
     "wins": 7,
     "played_events": 28,
-    "winrate": 0.25
+    "winrate": 0.25,
+    "last_attendance": "2026-12-22"
   },
   "Luca": {
     "attendances": 36,
@@ -21,7 +23,8 @@
     "hopfenhirn_des_monats_count": 1,
     "wins": 15,
     "played_events": 30,
-    "winrate": 0.5
+    "winrate": 0.5,
+    "last_attendance": "2026-12-22"
   },
   "Eric": {
     "attendances": 24,
@@ -29,7 +32,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 7,
     "played_events": 21,
-    "winrate": 0.3333
+    "winrate": 0.3333,
+    "last_attendance": "2026-12-22"
   },
   "Dennis M.": {
     "attendances": 18,
@@ -37,7 +41,8 @@
     "hopfenhirn_des_monats_count": 1,
     "wins": 7,
     "played_events": 15,
-    "winrate": 0.4667
+    "winrate": 0.4667,
+    "last_attendance": "2026-09-12"
   },
   "Fabsi": {
     "attendances": 17,
@@ -45,7 +50,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 7,
     "played_events": 15,
-    "winrate": 0.4667
+    "winrate": 0.4667,
+    "last_attendance": "2026-12-22"
   },
   "Arthur": {
     "attendances": 17,
@@ -53,7 +59,8 @@
     "hopfenhirn_des_monats_count": 5,
     "wins": 4,
     "played_events": 16,
-    "winrate": 0.25
+    "winrate": 0.25,
+    "last_attendance": "2026-12-22"
   },
   "Dennis G.": {
     "attendances": 14,
@@ -61,7 +68,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 3,
     "played_events": 13,
-    "winrate": 0.2308
+    "winrate": 0.2308,
+    "last_attendance": "2026-08-18"
   },
   "Christian": {
     "attendances": 11,
@@ -69,7 +77,8 @@
     "hopfenhirn_des_monats_count": 1,
     "wins": 3,
     "played_events": 10,
-    "winrate": 0.3
+    "winrate": 0.3,
+    "last_attendance": "2026-04-14"
   },
   "Toni": {
     "attendances": 11,
@@ -77,7 +86,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 2,
     "played_events": 8,
-    "winrate": 0.25
+    "winrate": 0.25,
+    "last_attendance": "2026-12-22"
   },
   "Marvin": {
     "attendances": 8,
@@ -85,7 +95,8 @@
     "hopfenhirn_des_monats_count": 3,
     "wins": 4,
     "played_events": 7,
-    "winrate": 0.5714
+    "winrate": 0.5714,
+    "last_attendance": "2026-12-22"
   },
   "Max": {
     "attendances": 8,
@@ -93,7 +104,8 @@
     "hopfenhirn_des_monats_count": 2,
     "wins": 2,
     "played_events": 7,
-    "winrate": 0.2857
+    "winrate": 0.2857,
+    "last_attendance": "2026-10-23"
   },
   "Philipp": {
     "attendances": 7,
@@ -101,7 +113,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 3,
     "played_events": 6,
-    "winrate": 0.5
+    "winrate": 0.5,
+    "last_attendance": "2026-12-22"
   },
   "Jan": {
     "attendances": 7,
@@ -109,7 +122,8 @@
     "hopfenhirn_des_monats_count": 1,
     "wins": 1,
     "played_events": 7,
-    "winrate": 0.1429
+    "winrate": 0.1429,
+    "last_attendance": "2026-12-22"
   },
   "Lenny": {
     "attendances": 5,
@@ -117,7 +131,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 1,
     "played_events": 4,
-    "winrate": 0.25
+    "winrate": 0.25,
+    "last_attendance": "2026-02-12"
   },
   "Sterni": {
     "attendances": 5,
@@ -125,7 +140,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 1,
     "played_events": 5,
-    "winrate": 0.2
+    "winrate": 0.2,
+    "last_attendance": "2025-09-17"
   },
   "Joost": {
     "attendances": 4,
@@ -133,7 +149,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 1,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2026-12-22"
   },
   "Marius": {
     "attendances": 4,
@@ -141,7 +158,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 4,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2025-05-14"
   },
   "Ole": {
     "attendances": 3,
@@ -149,7 +167,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 2,
     "played_events": 2,
-    "winrate": 1.0
+    "winrate": 1.0,
+    "last_attendance": "2024-04-19"
   },
   "Ceddy": {
     "attendances": 3,
@@ -157,7 +176,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 3,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2026-12-22"
   },
   "Torben": {
     "attendances": 2,
@@ -165,7 +185,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 2,
     "played_events": 2,
-    "winrate": 1.0
+    "winrate": 1.0,
+    "last_attendance": "2024-03-20"
   },
   "Nico": {
     "attendances": 2,
@@ -173,7 +194,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 1,
     "played_events": 2,
-    "winrate": 0.5
+    "winrate": 0.5,
+    "last_attendance": "2025-12-27"
   },
   "Eike": {
     "attendances": 2,
@@ -181,7 +203,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 1,
     "played_events": 2,
-    "winrate": 0.5
+    "winrate": 0.5,
+    "last_attendance": "2026-03-12"
   },
   "Roya": {
     "attendances": 2,
@@ -189,7 +212,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 2,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2025-04-19"
   },
   "Stefan": {
     "attendances": 1,
@@ -197,7 +221,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 1,
     "played_events": 1,
-    "winrate": 1.0
+    "winrate": 1.0,
+    "last_attendance": "2024-09-18"
   },
   "Yanneck": {
     "attendances": 1,
@@ -205,7 +230,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 1,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2024-08-28"
   },
   "Marc": {
     "attendances": 1,
@@ -213,7 +239,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 1,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2024-08-28"
   },
   "Tobi": {
     "attendances": 1,
@@ -221,7 +248,8 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 1,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2025-12-27"
   },
   "Nico B.": {
     "attendances": 1,
@@ -229,6 +257,7 @@
     "hopfenhirn_des_monats_count": 0,
     "wins": 0,
     "played_events": 1,
-    "winrate": 0.0
+    "winrate": 0.0,
+    "last_attendance": "2025-12-27"
   }
 }
